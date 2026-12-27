@@ -1,10 +1,10 @@
 [
   {
     "company": "Aptagrim Consulting Pvt Ltd",
-    "role": "Frontend Engineer",
+    "role": "Angular Developer",
     "period": "Feb 2026 - Present",
     "type": "Full time job",
-    "description": "Worked across application monitoring, financial collections, and talent platforms, building products spanning observability, agent workflows, analytics, video communication, and candidate management.",
+    "description": "Designed and delivered a full-stack Helpdesk platform with secure access for super-admin, support, and client users. Developing a project management and issue-tracking platform. Also built API and browser monitoring tools and integrated real-time video calling, transcription, and sentiment analysis.",
     "skills": [
       "Next.js",
       "React.js",
@@ -12,7 +12,10 @@
       "Node.js",
       "Express.js",
       "PostgreSQL",
-      "Docker"
+      "Docker",
+      "REST APIs",
+      "Redis",
+      "BullMQ"
     ]
   },
   {

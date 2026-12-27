@@ -1,23 +1,23 @@
 [
   {
-    "title": "Market Forge",
+    "title": "Perigee | Commerce in close orbit",
     "description": "A multi-vendor marketplace where vendors manage stores and sell products, while customers browse and purchase items seamlessly.",
     "images": [
-      "mf-logo.png",
-      "mf.png"
+      "perigee-app-showcase.png"
     ],
     "tech": [
       "Next.js",
       "Node.js",
       "Express.js",
       "PostgreSQL",
-      "AWS"
+      "Redis",
+      "BullMQ"
     ],
     "platforms": [
       "web"
     ],
-    "link": "",
-    "category": "Ongoing"
+    "link": "https://shop-at-perigee.vercel.app/",
+    "category": "LIVE"
   },
   {
     "title": "Asana AI",
